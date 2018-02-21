@@ -1,8 +1,8 @@
 # Overall Goal and Expectations
-Our team goal is to clone the _________ site and help each other to learn. Our expectation is that each of us will submit a daily standup (initially) and maintain a general understanding and desire to help one another through this process.
+Our team goal is to clone the [atomist.com](https://atomist.com/) site and help each other to learn. Our expectation is that each of us maintain a general understanding and desire to help one another through this process.
 
 ## Specific Goal
-Create a responsive, pixel perfect, and functionally complete copy of _______ website front page.
+Create a responsive, pixel perfect, and functionally complete copy of [atomist.com](https://atomist.com/) website front page.
 
 * We'll attempt to copy the design and function of the page to the best of our abilities.
 * If there's some function we can't copy, we'll leave a placeholder.
