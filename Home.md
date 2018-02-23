@@ -19,7 +19,6 @@ We will log issues in GitHub to assign tasks and discuss issues. We'll use waffl
 * CSS3
   * Flexbox
   * Grid
-  * Bootstrap (if needed)
 * JavaScript
   * jQuery (if needed)
 
