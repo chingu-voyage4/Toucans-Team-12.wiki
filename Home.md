@@ -46,3 +46,46 @@ We will host the site from the master branch. All pull requests will be merged i
 * Don't Repeat Yourself (DRY) code as often as possible.
 * Variable, Function, Class, etc... names should be as semantic as possible.
 
+## Github + Project management automated :
+* Add an issue, look at the number on the card.
+* Make a branch with a number of an issue at the end : 
+```
+$ git checkout -b refactor/license#33
+```
+* Push a branch to origin. It would move to `In Progress` - 
+```
+$ git push -u origin refactor/license#33
+```
+* Do commits
+* Push all the work done :-
+```
+$ git push
+```
+* Issue a pull request at Github - add `closes #33` in description - It will move to `review`.
+* Close PR and it moves to `Done`. (works only for merging into default branch.)
+* Delete the feature branch 
+``` 
+git branch -d <feature-branch>
+git push origin :<feature-branch>
+```
+
+## Naming branches
+  	* bug/fixed-all-caps
+  	* feature/giant-duck-modal
+  	* refactor/add-prop-types
+  	* style/everything-is-black
+
+## Commit titles
+
+  * Capitalize the first letter.
+  * Keep it short and clear.
+  Sample:
+```
+$ git commit -m “Fix routes priority"
+```
+ * If you have more to say, use the commit body.
+    Sample:
+```
+$ git commit -m “My commit title” -m “My commit body message”
+```
+
