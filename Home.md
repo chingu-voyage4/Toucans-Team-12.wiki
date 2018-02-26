@@ -46,7 +46,7 @@ We will host the site from the master branch. All pull requests will be merged i
 * Don't Repeat Yourself (DRY) code as often as possible.
 * Variable, Function, Class, etc... names should be as semantic as possible.
 
-## Github + Project management automated :
+## Github + Project management automated : 
 * Add an issue, look at the number on the card.
 * Make a branch with a number of an issue at the end : 
 ```
@@ -88,4 +88,8 @@ $ git commit -m “Fix routes priority"
 ```
 $ git commit -m “My commit title” -m “My commit body message”
 ```
+
+## Acknowledgments
+* (Anton Tymczenko)[https://github.com/AntonTymczenko]
+* (Francesco Agnoletto)[https://github.com/Kornil]
 
